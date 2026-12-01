@@ -44,7 +44,7 @@ const SidebarLayout = ({ ...props }: React.ComponentProps<typeof Sidebar>) => {
 
             <SidebarFooter className="p-4">
                 <div className="hide-menu flex flex-col gap-2">
-                    <NavSecondary />
+                    {/* <NavSecondary /> */}
                     <NavUser />
                 </div>
             </SidebarFooter>

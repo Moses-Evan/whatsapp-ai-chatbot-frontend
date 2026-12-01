@@ -7,12 +7,13 @@ export function NavUser() {
     const navItems = [
         {
             title: "Help Center",
-            url: "https://demos.shadcndashboard.dev/theme-pages/faq",
+            // url: "https://demos.shadcndashboard.dev/theme-pages/faq",
+            url: "#",
             icon: LifeBuoy,
         },
         {
             title: "Documentation",
-            url: "https://shadcndashboard.dev/docs",
+            url: "#",
             icon: BookOpen,
         },
     ]
