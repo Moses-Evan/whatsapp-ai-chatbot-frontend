@@ -1,1 +1,0 @@
-var e=`/assets/user-10-CLoojAuL.png`;export{e as t};

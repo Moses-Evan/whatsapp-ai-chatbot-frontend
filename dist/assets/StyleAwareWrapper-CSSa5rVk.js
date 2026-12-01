@@ -1,1 +1,0 @@
-import{t as e}from"./jsx-runtime-DT5YoMPD.js";var t=e(),n=({children:e,lyraClassName:n})=>(0,t.jsx)(`div`,{className:n,children:e});export{n as t};

@@ -38,6 +38,7 @@ export default defineConfig({
     },
 
     plugins: [svgr(), react()],
+    base: '/whatsapp-ai-chatbot-frontend/',
     server: {
     port: 4250, // Replace with your desired port
     strictPort: true, // Optional: exits if the port is already in use instead of trying the next one
