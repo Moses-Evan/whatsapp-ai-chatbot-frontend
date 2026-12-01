@@ -1,0 +1,1 @@
+var e=`/whatsapp-ai-chatbot-frontend/assets/user-2-nbPzL7c0.png`,t=`/whatsapp-ai-chatbot-frontend/assets/user-3-CELrRo0m.png`,n=`/whatsapp-ai-chatbot-frontend/assets/user-8-Dmi-EV_p.png`;export{t as n,e as r,n as t};

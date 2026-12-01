@@ -1,0 +1,1 @@
+var e=`/whatsapp-ai-chatbot-frontend/assets/avtar-B4XjYZAk.webp`;export{e as t};

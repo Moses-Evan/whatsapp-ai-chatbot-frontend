@@ -1,0 +1,1 @@
+import{a as e}from"./rolldown-runtime-CNC7AqOf.js";import{i as t,s as n,t as r,u as i}from"./jsx-runtime-mt-qEbE6.js";var a=e(i(),1);function o({children:e}){let{pathname:t}=n();return(0,a.useEffect)(()=>{window.scrollTo({top:0,left:0,behavior:`smooth`})},[t]),e||null}var s=r(),c=()=>(0,s.jsx)(s.Fragment,{children:(0,s.jsx)(o,{children:(0,s.jsx)(t,{})})});export{c as default};

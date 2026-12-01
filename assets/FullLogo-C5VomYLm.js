@@ -1,0 +1,1 @@
+import{n as e,t}from"./jsx-runtime-mt-qEbE6.js";var n=t(),r=()=>(0,n.jsx)(e,{to:`/`,className:`block w-fit max-w-[120px] overflow-hidden`,children:(0,n.jsx)(`h1`,{className:`whitespace-nowrap text-base font-semibold`,children:`Vino Tech`})});export{r as t};

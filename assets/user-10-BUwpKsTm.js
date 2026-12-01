@@ -1,0 +1,1 @@
+var e=`/whatsapp-ai-chatbot-frontend/assets/user-10-CLoojAuL.png`;export{e as t};

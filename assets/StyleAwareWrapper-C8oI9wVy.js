@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-mt-qEbE6.js";var t=e(),n=({children:e,lyraClassName:n})=>(0,t.jsx)(`div`,{className:n,children:e});export{n as t};
