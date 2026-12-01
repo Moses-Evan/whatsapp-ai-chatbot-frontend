@@ -10,14 +10,10 @@ import {
 import { Avatar, AvatarImage, AvatarFallback } from "src/components/ui/avatar";
 import { Button } from "src/components/ui/button";
 import { Icon } from "@iconify/react";
-
-import { cn } from "src/lib/utils";
 import { Mailbox } from 'lucide-react';
 
-import { profileDD } from "./data";
 import { Link } from "react-router";
 import avatar from '@/assets/images/profile/avtar.webp';
-import Buynow from '@/assets/images/backgrounds/sidebarbuynow.svg';
 export default function ProfileSheet() {
 
 
@@ -27,7 +23,7 @@ export default function ProfileSheet() {
       <SheetTrigger className="cursor-pointer hover:bg-primary/5 flex items-center justify-center rounded-full h-10 w-10">
         <Avatar className="h-8 w-8">
           <AvatarImage src={avatar} alt="profile" />
-          <AvatarFallback>CM</AvatarFallback>
+          <AvatarFallback>MC</AvatarFallback>
         </Avatar>
       </SheetTrigger>
 
@@ -50,83 +46,38 @@ export default function ProfileSheet() {
                 width={30}
                 height={30}
               />
-              <AvatarFallback>CM</AvatarFallback>
+              <AvatarFallback>MC</AvatarFallback>
             </Avatar>
 
             <div className="text-center">
-              <h6 className="text-lg font-semibold">Cameron</h6>
+              <h6 className="text-lg font-semibold">Maya Chen</h6>
               <div className="flex items-center gap-2 justify-center">
                 <Mailbox
                   size={18} className="text-muted-foreground"
                 />
                 <span className="text-sm font-normal text-muted-foreground">
-                  info@shadcndashboard.com
+                  demo@vinotech.com
                 </span>
               </div>
             </div>
           </div>
         </div>
 
-        {/* Menu List */}
-        <div className="border-t  border-border">
-          <ul className="flex flex-col gap-2 p-6">
-            {profileDD.map((item) => (
-              <li key={item.title} className="group">
-                <Link
-                  to={item.href}
-                  className={cn(
-                    "flex gap-3 py-2 px-3 rounded-md group-hover:bg-primary/5 text-muted-foreground"
-                  )}
-                >
-                  <item.avatar
-                    width={20}
-                    height={20}
-                    className="group-hover:text-primary"
-                  />
-
-                  <div className="flex gap-3 items-center">
-                    <h6 className="text-sm group-hover:text-primary">
-                      {item.title}
-                    </h6>
-
-                    {item.badge && (
-                      <span className="h-5 w-6 text-sm flex justify-center items-center text-primary rounded-sm bg-primary/5">
-                        4
-                      </span>
-                    )}
-                  </div>
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </div>
-
-        {/* Footer */}
         <SheetFooter className="px-0 pb-6">
           <div className="border-t border-border w-full">
             <div className="rounded-sm pt-6 flex flex-col justify-center items-center gap-3">
-              <div>
-                <img
-                  src={Buynow}
-                  alt="login-bg"
-                />
-              </div>
-
               <div className="text-center">
-                <h5 className="text-xl font-semibold">
-                  Grab ShadcnDashboard Admin
-                </h5>
-                <p className="text-sm text-muted-foreground">
-                  Customize your dashboard
-                </p>
+                <h5 className="text-base font-semibold">Demo workspace</h5>
+                <p className="mt-1 text-sm text-muted-foreground">Account access will be connected to your backend.</p>
               </div>
 
               <Button
                 variant="secondary"
-                render={<Link to="/auth/auth2/login" />}
+                nativeButton={false}
+                render={<Link to="/login" />}
                 className="text-primary"
               >
-                Log Out
+                Log out
               </Button>
             </div>
           </div>

@@ -47,7 +47,9 @@ interface PortalContextValue {
 const dateInDays = (days: number) => {
   const date = new Date();
   date.setDate(date.getDate() + days);
-  return date.toISOString().slice(0, 10);
+  const month = String(date.getMonth() + 1).padStart(2, "0");
+  const day = String(date.getDate()).padStart(2, "0");
+  return `${date.getFullYear()}-${month}-${day}`;
 };
 
 const initialAppointments: Appointment[] = [
@@ -56,12 +58,12 @@ const initialAppointments: Appointment[] = [
     customer: "Olivia Rhye",
     phone: "+1 (415) 555-0132",
     email: "olivia.rhye@example.com",
-    service: "Initial consultation",
+    service: "Consultation",
     date: dateInDays(0),
     time: "10:30 AM",
     duration: 45,
     status: "Confirmed",
-    notes: "First visit. Customer asked about parking.",
+    notes: "Customer asked what to prepare before the session.",
     source: "WhatsApp",
   },
   {
@@ -69,7 +71,7 @@ const initialAppointments: Appointment[] = [
     customer: "Phoenix Baker",
     phone: "+1 (415) 555-0168",
     email: "phoenix.baker@example.com",
-    service: "Follow-up visit",
+    service: "Follow-up session",
     date: dateInDays(0),
     time: "11:15 AM",
     duration: 30,
@@ -82,7 +84,7 @@ const initialAppointments: Appointment[] = [
     customer: "Lana Steiner",
     phone: "+1 (415) 555-0184",
     email: "lana.steiner@example.com",
-    service: "Wellness check",
+    service: "Strategy session",
     date: dateInDays(1),
     time: "09:00 AM",
     duration: 60,
@@ -95,7 +97,7 @@ const initialAppointments: Appointment[] = [
     customer: "Demi Wilkinson",
     phone: "+1 (415) 555-0191",
     email: "demi.wilkinson@example.com",
-    service: "Initial consultation",
+    service: "Consultation",
     date: dateInDays(1),
     time: "01:30 PM",
     duration: 45,
@@ -108,7 +110,7 @@ const initialAppointments: Appointment[] = [
     customer: "Candice Wu",
     phone: "+1 (415) 555-0173",
     email: "candice.wu@example.com",
-    service: "Follow-up visit",
+    service: "Follow-up session",
     date: dateInDays(-1),
     time: "02:00 PM",
     duration: 30,
@@ -121,7 +123,7 @@ const initialAppointments: Appointment[] = [
     customer: "Natali Craig",
     phone: "+1 (415) 555-0116",
     email: "natali.craig@example.com",
-    service: "Wellness check",
+    service: "Strategy session",
     date: dateInDays(3),
     time: "03:15 PM",
     duration: 60,
@@ -136,7 +138,7 @@ const initialMessages: PortalMessage[] = [
     id: "MSG-01",
     customer: "Olivia Rhye",
     phone: "+1 (415) 555-0132",
-    text: "Your initial consultation is confirmed for today at 10:30 AM. Reply here if you need to make a change.",
+    text: "Your consultation is confirmed for today at 10:30 AM. Reply here if you need to make a change.",
     createdAt: new Date(Date.now() - 8 * 60_000).toISOString(),
     direction: "outgoing",
     status: "Read",
@@ -172,7 +174,7 @@ const initialMessages: PortalMessage[] = [
     id: "MSG-05",
     customer: "Demi Wilkinson",
     phone: "+1 (415) 555-0191",
-    text: "I'd like to book an initial consultation for tomorrow afternoon.",
+    text: "I'd like to book a consultation for tomorrow afternoon.",
     createdAt: new Date(Date.now() - 2 * 60 * 60_000).toISOString(),
     direction: "incoming",
     status: "Read",
@@ -191,21 +193,21 @@ const initialMessages: PortalMessage[] = [
 const initialServices: AppointmentService[] = [
   {
     id: "SRV-01",
-    name: "Initial consultation",
+    name: "Consultation",
     duration: 45,
     price: 85,
     description: "A first visit to understand your needs and recommend next steps.",
   },
   {
     id: "SRV-02",
-    name: "Follow-up visit",
+    name: "Follow-up session",
     duration: 30,
     price: 55,
     description: "A focused follow-up with your specialist.",
   },
   {
     id: "SRV-03",
-    name: "Wellness check",
+    name: "Strategy session",
     duration: 60,
     price: 110,
     description: "A comprehensive wellness appointment.",
