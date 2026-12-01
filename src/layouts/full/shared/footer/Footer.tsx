@@ -4,7 +4,7 @@ export default function Footer() {
             <p className="text-sm text-muted-foreground">
                 © 2026 Vino Tech · WhatsApp booking workspace
             </p>
-            <p className="text-sm text-muted-foreground"></p>
+            <p className="text-sm text-muted-foreground">Appointments · Services · Customer messages</p>
         </div>
     );
 }

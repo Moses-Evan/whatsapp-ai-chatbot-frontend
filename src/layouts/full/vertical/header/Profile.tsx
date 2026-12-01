@@ -23,7 +23,7 @@ export default function ProfileSheet() {
       <SheetTrigger className="cursor-pointer hover:bg-primary/5 flex items-center justify-center rounded-full h-10 w-10">
         <Avatar className="h-8 w-8">
           <AvatarImage src={avatar} alt="profile" />
-          <AvatarFallback>MC</AvatarFallback>
+          <AvatarFallback>U</AvatarFallback>
         </Avatar>
       </SheetTrigger>
 
@@ -46,17 +46,17 @@ export default function ProfileSheet() {
                 width={30}
                 height={30}
               />
-              <AvatarFallback>MC</AvatarFallback>
+              <AvatarFallback>U</AvatarFallback>
             </Avatar>
 
             <div className="text-center">
-              <h6 className="text-lg font-semibold">Maya Chen</h6>
+              <h6 className="text-lg font-semibold">User</h6>
               <div className="flex items-center gap-2 justify-center">
                 <Mailbox
                   size={18} className="text-muted-foreground"
                 />
                 <span className="text-sm font-normal text-muted-foreground">
-                  demo@vinotech.com
+                  user@vinotech.com
                 </span>
               </div>
             </div>
@@ -67,8 +67,8 @@ export default function ProfileSheet() {
           <div className="border-t border-border w-full">
             <div className="rounded-sm pt-6 flex flex-col justify-center items-center gap-3">
               <div className="text-center">
-                <h5 className="text-base font-semibold">Demo workspace</h5>
-                <p className="mt-1 text-sm text-muted-foreground">Account access will be connected to your backend.</p>
+                <h5 className="text-base font-semibold">Vino Tech</h5>
+                <p className="mt-1 text-sm text-muted-foreground">Salon business account</p>
               </div>
 
               <Button

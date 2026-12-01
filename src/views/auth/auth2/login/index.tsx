@@ -7,14 +7,14 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 
 const benefits = [
-  "See every WhatsApp booking in one place",
+  "Manage every salon appointment in one place",
   "Keep customer conversations close at hand",
-  "Build the appointment menu your customers use",
+  "Showcase your services and prices on WhatsApp",
 ];
 
 export default function PortalLogin() {
   const navigate = useNavigate();
-  const [email, setEmail] = useState("demo@vinotech.com");
+  const [email, setEmail] = useState("user@vinotech.com");
   const [password, setPassword] = useState("");
 
   const signIn = (event: FormEvent<HTMLFormElement>) => {
@@ -37,10 +37,10 @@ export default function PortalLogin() {
             <span className="size-2 rounded-full bg-emerald-300" /> WhatsApp booking workspace
           </div>
           <h1 className="text-4xl font-semibold leading-tight tracking-tight xl:text-5xl">
-            Turn every conversation into a confirmed appointment.
+            Turn every WhatsApp enquiry into a salon appointment.
           </h1>
           <p className="mt-5 max-w-lg text-base leading-7 text-emerald-100/75">
-            A clear view of your bookings, customer messages, and the menu that powers your WhatsApp experience.
+            Manage bookings, customer conversations and salon services from one workspace.
           </p>
 
           <div className="mt-9 space-y-4">
@@ -70,9 +70,9 @@ export default function PortalLogin() {
           </div>
 
           <div className="mb-8">
-            <div className="mb-4 flex size-12 items-center justify-center rounded-2xl bg-emerald-50 text-emerald-700"><ShieldCheck className="size-6" /></div>
+            <div className="mb-4 flex size-12 items-center justify-center rounded-2xl bg-emerald-50 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300"><ShieldCheck className="size-6" /></div>
             <h2 className="text-2xl font-semibold tracking-tight">Welcome back</h2>
-            <p className="mt-2 text-sm text-muted-foreground">Sign in to manage your business WhatsApp bookings.</p>
+            <p className="mt-2 text-sm text-muted-foreground">Sign in to manage your salon appointments and customer messages.</p>
           </div>
 
           <form onSubmit={signIn} className="space-y-5">
@@ -83,7 +83,6 @@ export default function PortalLogin() {
             <div className="space-y-2">
               <div className="flex items-center justify-between gap-3">
                 <Label htmlFor="business-password">Password</Label>
-                <span className="text-xs text-muted-foreground">Demo mode</span>
               </div>
               <Input id="business-password" type="password" autoComplete="current-password" required value={password} onChange={(event) => setPassword(event.target.value)} placeholder="Enter your password" className="h-11" />
             </div>
@@ -92,12 +91,7 @@ export default function PortalLogin() {
             </Button>
           </form>
 
-          <div className="mt-5 rounded-xl border border-emerald-100 bg-emerald-50/60 p-4">
-            <p className="text-xs font-semibold text-emerald-900">Mock portal access</p>
-            <p className="mt-1 text-xs leading-relaxed text-emerald-800/80">Use any valid email and password to enter. Authentication will be connected when the backend is ready.</p>
-          </div>
-
-          <p className="mt-8 text-center text-xs text-muted-foreground">By continuing, you agree to your business workspace terms.</p>
+          <p className="mt-8 text-center text-xs text-muted-foreground">© 2026 Vino Tech</p>
         </div>
       </section>
     </main>
