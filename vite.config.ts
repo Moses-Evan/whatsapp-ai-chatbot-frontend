@@ -12,34 +12,36 @@ const __dirname = dirname(__filename);
 
 // https://vitejs.dev/config/
 export default defineConfig({
-    resolve: {
-        alias: {
-            src: resolve(__dirname, 'src'),
-            '@': resolve(__dirname, 'src'),
-        },
+  resolve: {
+    alias: {
+      src: resolve(__dirname, 'src'),
+      '@': resolve(__dirname, 'src'),
     },
-    optimizeDeps: {
-        esbuildOptions: {
-            plugins: [
-                {
-                    name: 'load-js-files-as-tsx',
-                    setup(build: { onLoad: (arg0: { filter: RegExp; }, arg1: (args: any) => Promise<{ loader: string; contents: string; }>) => void; }) {
-                        build.onLoad(
-                            { filter: /src\\.*\.js$/ },
-                            async (args) => ({
-                                loader: 'tsx',
-                                contents: await fs.readFile(args.path, 'utf8'),
-                            })
-                        );
-                    },
-                },
-            ],
+  },
+  optimizeDeps: {
+    esbuildOptions: {
+      plugins: [
+        {
+          name: 'load-js-files-as-tsx',
+          setup(build: {
+            onLoad: (
+              arg0: { filter: RegExp },
+              arg1: (args: any) => Promise<{ loader: string; contents: string }>,
+            ) => void;
+          }) {
+            build.onLoad({ filter: /src\\.*\.js$/ }, async (args) => ({
+              loader: 'tsx',
+              contents: await fs.readFile(args.path, 'utf8'),
+            }));
+          },
         },
+      ],
     },
+  },
 
-    plugins: [svgr(), react()],
-    base: '/whatsapp-ai-chatbot-frontend/',
-    server: {
+  plugins: [svgr(), react()],
+  base: '/whatsapp-ai-chatbot-frontend/',
+  server: {
     port: 4250, // Replace with your desired port
     strictPort: true, // Optional: exits if the port is already in use instead of trying the next one
   },
